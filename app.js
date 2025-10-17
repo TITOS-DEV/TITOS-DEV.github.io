@@ -79,7 +79,7 @@ const DATA = {
       subcategorias: [
         {
           id: 'res',
-          nombre: 'Res',
+          nombre: 'Ress',
           descripcion: 'Cortes de res y salsas.aa',
           grupos: [
             {
