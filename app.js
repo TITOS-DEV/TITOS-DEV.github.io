@@ -80,7 +80,7 @@ const DATA = {
         {
           id: 'res',
           nombre: 'Res',
-          descripcion: 'Cortes de res y salsas.',
+          descripcion: 'Cortes de res y salsas.aa',
           grupos: [
             {
               id: 'plancha',
